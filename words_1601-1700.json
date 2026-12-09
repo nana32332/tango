@@ -1,0 +1,1724 @@
+{
+  "source": "MINIMAL PHRASES Stage 3 (5) 名詞・(6) 形容詞・(7) 副詞 p.265-280",
+  "range": [
+    1601,
+    1700
+  ],
+  "entries": [
+    {
+      "number": 1601,
+      "type": "赤",
+      "english": "corruption",
+      "japanese": "腐敗；堕落",
+      "example": {
+        "en": "political {corruption}",
+        "ja": "政治の{腐敗}"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "corrupt",
+          "part_of_speech": "形容詞",
+          "japanese": "腐敗した、堕落した"
+        }
+      ]
+    },
+    {
+      "number": 1602,
+      "type": "赤",
+      "english": "germ",
+      "japanese": "細菌；病原体",
+      "example": {
+        "en": "{germ}s and viruses",
+        "ja": "{細菌}とウイルス"
+      },
+      "related": []
+    },
+    {
+      "number": 1603,
+      "type": "赤",
+      "english": "revenue",
+      "japanese": "収入",
+      "example": {
+        "en": "have {revenue} of $100,000",
+        "ja": "10万ドルの{収入}がある"
+      },
+      "related": [
+        {
+          "type": "=",
+          "english": "income",
+          "part_of_speech": "名詞",
+          "japanese": "収入"
+        },
+        {
+          "type": "⇔",
+          "english": "expenditure",
+          "part_of_speech": "名詞",
+          "japanese": "支出"
+        }
+      ]
+    },
+    {
+      "number": 1604,
+      "type": "赤",
+      "english": "spouse",
+      "japanese": "配偶者；結婚相手、夫、妻",
+      "example": {
+        "en": "rely on your {spouse}",
+        "ja": "{配偶者}に頼る"
+      },
+      "related": []
+    },
+    {
+      "number": 1605,
+      "type": "赤",
+      "english": "epidemic",
+      "japanese": "流行；伝染病",
+      "example": {
+        "en": "cholera {epidemic}",
+        "ja": "コレラの{流行}"
+      },
+      "related": []
+    },
+    {
+      "number": 1606,
+      "type": "赤",
+      "english": "mortality",
+      "japanese": "死亡(率)；死亡者数",
+      "example": {
+        "en": "America's infant {mortality} rate",
+        "ja": "アメリカの幼児{死亡}率"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "mortal",
+          "part_of_speech": "形容詞・名詞",
+          "japanese": "死ぬべき運命の；人間"
+        },
+        {
+          "type": "◇",
+          "english": "immortal",
+          "part_of_speech": "形容詞",
+          "japanese": "不死の、永遠の"
+        },
+        {
+          "type": "◇",
+          "english": "immortality",
+          "part_of_speech": "名詞",
+          "japanese": "不死、不滅"
+        }
+      ]
+    },
+    {
+      "number": 1607,
+      "type": "赤",
+      "english": "syndrome",
+      "japanese": "症候群",
+      "example": {
+        "en": "economy class {syndrome}",
+        "ja": "エコノミークラス{症候群}"
+      },
+      "related": []
+    },
+    {
+      "number": 1608,
+      "type": "赤",
+      "english": "retail",
+      "japanese": "小売り；～を小売りする",
+      "example": {
+        "en": "the {retail} price",
+        "ja": "{小売り}の値段"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "retailer",
+          "part_of_speech": "名詞",
+          "japanese": "小売業者"
+        }
+      ]
+    },
+    {
+      "number": 1609,
+      "type": "赤",
+      "english": "dose",
+      "japanese": "量；(1回分の)服用量",
+      "example": {
+        "en": "take a large {dose} of vitamin C",
+        "ja": "大{量}のビタミンCを服用する"
+      },
+      "related": []
+    },
+    {
+      "number": 1610,
+      "type": "赤",
+      "english": "beverage",
+      "japanese": "飲料",
+      "example": {
+        "en": "alcoholic {beverage}s",
+        "ja": "アルコール{飲料}"
+      },
+      "related": []
+    },
+    {
+      "number": 1611,
+      "type": "赤",
+      "english": "metabolism",
+      "japanese": "新陳代謝",
+      "example": {
+        "en": "regulate {metabolism}",
+        "ja": "{新陳代謝}を調整する"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "metabolic",
+          "part_of_speech": "形容詞",
+          "japanese": "新陳代謝の"
+        }
+      ]
+    },
+    {
+      "number": 1612,
+      "type": "赤",
+      "english": "hybrid",
+      "japanese": "交配種；雑種；雑種の",
+      "example": {
+        "en": "a {hybrid} of two plants",
+        "ja": "2つの植物の{交配種}"
+      },
+      "related": []
+    },
+    {
+      "number": 1613,
+      "type": "赤",
+      "english": "scent",
+      "japanese": "香り；におい",
+      "example": {
+        "en": "the sweet {scent} of roses",
+        "ja": "バラの甘い{香り}"
+      },
+      "related": []
+    },
+    {
+      "number": 1614,
+      "type": "赤",
+      "english": "inflammation",
+      "japanese": "炎症",
+      "example": {
+        "en": "reduce {inflammation} in the eye",
+        "ja": "眼の{炎症}を軽減する"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "inflammatory",
+          "part_of_speech": "形容詞",
+          "japanese": "炎症性の、炎症を起こす"
+        },
+        {
+          "type": "◇",
+          "english": "anti-inflammatory",
+          "part_of_speech": "形容詞",
+          "japanese": "抗炎の"
+        },
+        {
+          "type": "◇",
+          "english": "inflame",
+          "part_of_speech": "動詞",
+          "japanese": "～に炎症を起こさせる"
+        }
+      ]
+    },
+    {
+      "number": 1615,
+      "type": "赤",
+      "english": "pill",
+      "japanese": "薬；錠剤",
+      "example": {
+        "en": "take sleeping {pill}s",
+        "ja": "睡眠{薬}を飲む"
+      },
+      "related": []
+    },
+    {
+      "number": 1616,
+      "type": "赤",
+      "english": "grave",
+      "japanese": "重大な；重々しい；墓",
+      "example": {
+        "en": "be in {grave} danger",
+        "ja": "{重大な}危機にある"
+      },
+      "related": [
+        {
+          "type": "=",
+          "english": "serious",
+          "part_of_speech": "形容詞",
+          "japanese": "重大な"
+        }
+      ]
+    },
+    {
+      "number": 1617,
+      "type": "赤",
+      "english": "fertile",
+      "japanese": "肥えた",
+      "example": {
+        "en": "{fertile} soil",
+        "ja": "{肥えた}土壌"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "fertility",
+          "part_of_speech": "名詞",
+          "japanese": "多産、肥沃さ"
+        },
+        {
+          "type": "◇",
+          "english": "fertilizer",
+          "part_of_speech": "名詞",
+          "japanese": "肥料"
+        },
+        {
+          "type": "◇",
+          "english": "barren",
+          "part_of_speech": "形容詞",
+          "japanese": "不毛の、実りのない"
+        }
+      ]
+    },
+    {
+      "number": 1618,
+      "type": "赤",
+      "english": "hostile",
+      "japanese": "反感を持つ；敵意を持った",
+      "example": {
+        "en": "be {hostile} to the government",
+        "ja": "政府に{反感を持つ}"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "hostility",
+          "part_of_speech": "名詞",
+          "japanese": "敵意"
+        }
+      ]
+    },
+    {
+      "number": 1619,
+      "type": "赤",
+      "english": "indispensable",
+      "japanese": "不可欠だ",
+      "example": {
+        "en": "Water is {indispensable} to life.",
+        "ja": "水は生命にとって{不可欠だ}"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "dispense",
+          "part_of_speech": "動詞",
+          "japanese": "(機械などが現金・飲料など)を出す、(情報など)を与える"
+        },
+        {
+          "type": "=",
+          "english": "essential",
+          "part_of_speech": "形容詞",
+          "japanese": "不可欠な"
+        },
+        {
+          "type": "=",
+          "english": "necessary",
+          "part_of_speech": "形容詞",
+          "japanese": "不可欠な"
+        },
+        {
+          "type": "=",
+          "english": "vital",
+          "part_of_speech": "形容詞",
+          "japanese": "不可欠な"
+        }
+      ]
+    },
+    {
+      "number": 1620,
+      "type": "赤",
+      "english": "oriented",
+      "japanese": "志向の；関心がある",
+      "example": {
+        "en": "an information-{oriented} society",
+        "ja": "情報{志向の}社会"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "orientation",
+          "part_of_speech": "名詞",
+          "japanese": "適応；方向づけ、オリエンテーション"
+        },
+        {
+          "type": "◇",
+          "english": "Oriental",
+          "part_of_speech": "形容詞",
+          "japanese": "東洋の"
+        }
+      ]
+    },
+    {
+      "number": 1621,
+      "type": "赤",
+      "english": "splendid",
+      "japanese": "すばらしい；壮麗な",
+      "example": {
+        "en": "a {splendid} view",
+        "ja": "{すばらしい}景色"
+      },
+      "related": []
+    },
+    {
+      "number": 1622,
+      "type": "赤",
+      "english": "competent",
+      "japanese": "有能な",
+      "example": {
+        "en": "a {competent} teacher",
+        "ja": "{有能な}教師"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "competence",
+          "part_of_speech": "名詞",
+          "japanese": "能力、力量"
+        },
+        {
+          "type": "◇",
+          "english": "incompetent",
+          "part_of_speech": "形容詞",
+          "japanese": "無能な"
+        },
+        {
+          "type": "◇",
+          "english": "compete",
+          "part_of_speech": "動詞",
+          "japanese": "競争する"
+        },
+        {
+          "type": "=",
+          "english": "skillful",
+          "part_of_speech": "形容詞",
+          "japanese": "有能な"
+        }
+      ]
+    },
+    {
+      "number": 1623,
+      "type": "赤",
+      "english": "supreme",
+      "japanese": "最高の",
+      "example": {
+        "en": "{supreme} joy",
+        "ja": "{最高の}喜び"
+      },
+      "related": []
+    },
+    {
+      "number": 1624,
+      "type": "赤",
+      "english": "straightforward",
+      "japanese": "わかりやすい；簡単な；率直な",
+      "example": {
+        "en": "{straightforward} language",
+        "ja": "{わかりやすい}言葉遣い"
+      },
+      "related": []
+    },
+    {
+      "number": 1625,
+      "type": "赤",
+      "english": "sacred",
+      "japanese": "聖；神聖な",
+      "example": {
+        "en": "a land {sacred} to Islam",
+        "ja": "イスラム教徒の{聖}地"
+      },
+      "related": [
+        {
+          "type": "=",
+          "english": "holy",
+          "part_of_speech": "形容詞",
+          "japanese": "神聖な"
+        }
+      ]
+    },
+    {
+      "number": 1626,
+      "type": "赤",
+      "english": "bold",
+      "japanese": "大胆な",
+      "example": {
+        "en": "take {bold} action",
+        "ja": "{大胆な}行動をとる"
+      },
+      "related": [
+        {
+          "type": "=",
+          "english": "brave",
+          "part_of_speech": "形容詞",
+          "japanese": "大胆な"
+        },
+        {
+          "type": "=",
+          "english": "daring",
+          "part_of_speech": "形容詞",
+          "japanese": "大胆な"
+        }
+      ]
+    },
+    {
+      "number": 1627,
+      "type": "赤",
+      "english": "uneasy",
+      "japanese": "不安な",
+      "example": {
+        "en": "feel {uneasy} about the future",
+        "ja": "将来について{不安な}気持ちになる"
+      },
+      "related": []
+    },
+    {
+      "number": 1628,
+      "type": "赤",
+      "english": "neat",
+      "japanese": "きちんとした；こぎれいな",
+      "example": {
+        "en": "{neat} clothes",
+        "ja": "{きちんとした}服"
+      },
+      "related": []
+    },
+    {
+      "number": 1629,
+      "type": "赤",
+      "english": "shallow",
+      "japanese": "浅い；浅はかな",
+      "example": {
+        "en": "a {shallow} river",
+        "ja": "{浅い}川"
+      },
+      "related": [
+        {
+          "type": "⇔",
+          "english": "deep",
+          "part_of_speech": "形容詞",
+          "japanese": "深い"
+        }
+      ]
+    },
+    {
+      "number": 1630,
+      "type": "赤",
+      "english": "fake",
+      "japanese": "にせ物の；にせ物；～を偽造する",
+      "example": {
+        "en": "make a {fake} cake",
+        "ja": "{にせ物の}ケーキを作る"
+      },
+      "related": []
+    },
+    {
+      "number": 1631,
+      "type": "赤",
+      "english": "superficial",
+      "japanese": "表面的な；うわべの；浅薄な",
+      "example": {
+        "en": "a {superficial} difference",
+        "ja": "{表面的な}違い"
+      },
+      "related": []
+    },
+    {
+      "number": 1632,
+      "type": "赤",
+      "english": "absurd",
+      "japanese": "ばかげた",
+      "example": {
+        "en": "a completely {absurd} idea",
+        "ja": "まったく{ばかげた}考え"
+      },
+      "related": [
+        {
+          "type": "=",
+          "english": "foolish",
+          "part_of_speech": "形容詞",
+          "japanese": "ばかげた"
+        }
+      ]
+    },
+    {
+      "number": 1633,
+      "type": "赤",
+      "english": "fragile",
+      "japanese": "壊れやすい；もろい",
+      "example": {
+        "en": "{fragile} items",
+        "ja": "{壊れやすい}物"
+      },
+      "related": []
+    },
+    {
+      "number": 1634,
+      "type": "赤",
+      "english": "respectable",
+      "japanese": "ちゃんとした；立派な；下品でない",
+      "example": {
+        "en": "a girl from a {respectable} family",
+        "ja": "{ちゃんとした}家の娘"
+      },
+      "related": []
+    },
+    {
+      "number": 1635,
+      "type": "赤",
+      "english": "magnificent",
+      "japanese": "すばらしい；立派な",
+      "example": {
+        "en": "a {magnificent} view",
+        "ja": "{すばらしい}光景"
+      },
+      "related": []
+    },
+    {
+      "number": 1636,
+      "type": "赤",
+      "english": "infinite",
+      "japanese": "無限の",
+      "example": {
+        "en": "an {infinite} number of stars",
+        "ja": "{無限の}数の星"
+      },
+      "related": []
+    },
+    {
+      "number": 1637,
+      "type": "赤",
+      "english": "comprehensive",
+      "japanese": "包括的；総合的な、広範囲の",
+      "example": {
+        "en": "a {comprehensive} study",
+        "ja": "{包括的}研究"
+      },
+      "related": []
+    },
+    {
+      "number": 1638,
+      "type": "赤",
+      "english": "steep",
+      "japanese": "険しい；急な",
+      "example": {
+        "en": "a {steep} slope",
+        "ja": "{険しい}坂"
+      },
+      "related": []
+    },
+    {
+      "number": 1639,
+      "type": "赤",
+      "english": "gross",
+      "japanese": "総；総計の；(誤りなどが)ひどい",
+      "example": {
+        "en": "the {gross} domestic product",
+        "ja": "国内{総}生産"
+      },
+      "related": []
+    },
+    {
+      "number": 1640,
+      "type": "赤",
+      "english": "subsequent",
+      "japanese": "次に起こる；(時間的に)後の、次の",
+      "example": {
+        "en": "prepare for {subsequent} events",
+        "ja": "{次に起こる}出来事に備える"
+      },
+      "related": [
+        {
+          "type": "=",
+          "english": "following",
+          "part_of_speech": "形容詞",
+          "japanese": "(時間的に)後の、次の"
+        }
+      ]
+    },
+    {
+      "number": 1641,
+      "type": "赤",
+      "english": "sincere",
+      "japanese": "心からの；誠実な",
+      "example": {
+        "en": "my {sincere} apologies",
+        "ja": "私の{心からの}謝罪"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "sincerity",
+          "part_of_speech": "名詞",
+          "japanese": "誠実、誠意"
+        }
+      ]
+    },
+    {
+      "number": 1642,
+      "type": "赤",
+      "english": "toxic",
+      "japanese": "有毒な",
+      "example": {
+        "en": "a {toxic} gas",
+        "ja": "{有毒な}ガス"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "toxin",
+          "part_of_speech": "名詞",
+          "japanese": "毒"
+        },
+        {
+          "type": "=",
+          "english": "poisonous",
+          "part_of_speech": "形容詞",
+          "japanese": "有毒な"
+        }
+      ]
+    },
+    {
+      "number": 1643,
+      "type": "赤",
+      "english": "neutral",
+      "japanese": "中立の；公平な",
+      "example": {
+        "en": "take a {neutral} position",
+        "ja": "{中立の}立場をとる"
+      },
+      "related": []
+    },
+    {
+      "number": 1644,
+      "type": "赤",
+      "english": "diligent",
+      "japanese": "勤勉な",
+      "example": {
+        "en": "a {diligent} student",
+        "ja": "{勤勉な}学生"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "diligence",
+          "part_of_speech": "名詞",
+          "japanese": "勤勉さ"
+        },
+        {
+          "type": "=",
+          "english": "hardworking",
+          "part_of_speech": "形容詞",
+          "japanese": "勤勉な"
+        },
+        {
+          "type": "=",
+          "english": "industrious",
+          "part_of_speech": "形容詞",
+          "japanese": "勤勉な"
+        }
+      ]
+    },
+    {
+      "number": 1645,
+      "type": "赤",
+      "english": "sore",
+      "japanese": "痛い",
+      "example": {
+        "en": "have a {sore} throat",
+        "ja": "のどが{痛い}"
+      },
+      "related": []
+    },
+    {
+      "number": 1646,
+      "type": "赤",
+      "english": "contaminated",
+      "japanese": "汚染された",
+      "example": {
+        "en": "drink {contaminated} water",
+        "ja": "{汚染された}水を飲む"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "contaminate",
+          "part_of_speech": "動詞",
+          "japanese": "～を汚染する"
+        },
+        {
+          "type": "◇",
+          "english": "contamination",
+          "part_of_speech": "名詞",
+          "japanese": "汚染"
+        },
+        {
+          "type": "=",
+          "english": "polluted",
+          "part_of_speech": "形容詞",
+          "japanese": "汚染された"
+        },
+        {
+          "type": "=",
+          "english": "pollute",
+          "part_of_speech": "動詞",
+          "japanese": "～を汚染する"
+        },
+        {
+          "type": "=",
+          "english": "pollution",
+          "part_of_speech": "名詞",
+          "japanese": "汚染"
+        }
+      ]
+    },
+    {
+      "number": 1647,
+      "type": "赤",
+      "english": "ambiguous",
+      "japanese": "あいまいな；多義的な",
+      "example": {
+        "en": "an {ambiguous} expression",
+        "ja": "{あいまいな}表現"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "ambiguity",
+          "part_of_speech": "名詞",
+          "japanese": "あいまいさ、多義"
+        }
+      ]
+    },
+    {
+      "number": 1648,
+      "type": "赤",
+      "english": "oral",
+      "japanese": "口述の",
+      "example": {
+        "en": "an {oral} examination",
+        "ja": "{口述の}試験"
+      },
+      "related": [
+        {
+          "type": "⇔",
+          "english": "written",
+          "part_of_speech": "形容詞",
+          "japanese": "筆記の"
+        }
+      ]
+    },
+    {
+      "number": 1649,
+      "type": "赤",
+      "english": "restless",
+      "japanese": "落ち着かない；そわそわした、不安な",
+      "example": {
+        "en": "spend a {restless} night",
+        "ja": "{落ち着かない}夜を過ごす"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "rest",
+          "part_of_speech": "名詞・動詞",
+          "japanese": "休息；残り；休む；～を休ませる"
+        }
+      ]
+    },
+    {
+      "number": 1650,
+      "type": "赤",
+      "english": "rotten",
+      "japanese": "腐った",
+      "example": {
+        "en": "smell like {rotten} eggs",
+        "ja": "{腐った}卵のようににおう"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "rot",
+          "part_of_speech": "動詞",
+          "japanese": "腐る；～を腐らせる"
+        }
+      ]
+    },
+    {
+      "number": 1651,
+      "type": "赤",
+      "english": "vigorous",
+      "japanese": "精力的な；元気はつらつな",
+      "example": {
+        "en": "{vigorous} activity",
+        "ja": "{精力的な}活動"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "vigor",
+          "part_of_speech": "名詞",
+          "japanese": "精力、活力、力強さ"
+        }
+      ]
+    },
+    {
+      "number": 1652,
+      "type": "赤",
+      "english": "immense",
+      "japanese": "莫大な；計り知れぬ",
+      "example": {
+        "en": "an {immense} amount of information",
+        "ja": "{莫大な}量の情報"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "immensely",
+          "part_of_speech": "副詞",
+          "japanese": "ものすごく"
+        }
+      ]
+    },
+    {
+      "number": 1653,
+      "type": "赤",
+      "english": "metropolitan",
+      "japanese": "大都市",
+      "example": {
+        "en": "{metropolitan} areas",
+        "ja": "{大都市}圏"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "metropolis",
+          "part_of_speech": "名詞",
+          "japanese": "大都市、主要な都市"
+        }
+      ]
+    },
+    {
+      "number": 1654,
+      "type": "赤",
+      "english": "punctual",
+      "japanese": "時間をきっちり守る",
+      "example": {
+        "en": "be {punctual} for an appointment",
+        "ja": "約束の{時間をきっちり守る}"
+      },
+      "related": []
+    },
+    {
+      "number": 1655,
+      "type": "赤",
+      "english": "solitary",
+      "japanese": "孤独な；寂しい",
+      "example": {
+        "en": "a {solitary} old man",
+        "ja": "{孤独な}老人"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "solitude",
+          "part_of_speech": "名詞",
+          "japanese": "孤独、寂しさ"
+        },
+        {
+          "type": "=",
+          "english": "lonely",
+          "part_of_speech": "形容詞",
+          "japanese": "寂しい"
+        }
+      ]
+    },
+    {
+      "number": 1656,
+      "type": "赤",
+      "english": "collective",
+      "japanese": "集団；集合的な",
+      "example": {
+        "en": "take {collective} action",
+        "ja": "{集団}行動を起こす"
+      },
+      "related": []
+    },
+    {
+      "number": 1657,
+      "type": "赤",
+      "english": "diplomatic",
+      "japanese": "外交；外交的な",
+      "example": {
+        "en": "break off {diplomatic} relations",
+        "ja": "{外交}関係を断絶する"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "diplomacy",
+          "part_of_speech": "名詞",
+          "japanese": "外交"
+        },
+        {
+          "type": "◇",
+          "english": "diplomat",
+          "part_of_speech": "名詞",
+          "japanese": "外交官"
+        }
+      ]
+    },
+    {
+      "number": 1658,
+      "type": "赤",
+      "english": "nasty",
+      "japanese": "不快な；嫌な；意地の悪い",
+      "example": {
+        "en": "a {nasty} smell",
+        "ja": "{不快な}におい"
+      },
+      "related": [
+        {
+          "type": "=",
+          "english": "unpleasant",
+          "part_of_speech": "形容詞",
+          "japanese": "嫌な"
+        }
+      ]
+    },
+    {
+      "number": 1659,
+      "type": "赤",
+      "english": "helpless",
+      "japanese": "無力な",
+      "example": {
+        "en": "a {helpless} baby",
+        "ja": "{無力な}赤ん坊"
+      },
+      "related": []
+    },
+    {
+      "number": 1660,
+      "type": "赤",
+      "english": "explicit",
+      "japanese": "明確な；露骨な、はっきりとした",
+      "example": {
+        "en": "give {explicit} instructions",
+        "ja": "{明確な}指示を与える"
+      },
+      "related": [
+        {
+          "type": "⇔",
+          "english": "implicit",
+          "part_of_speech": "形容詞",
+          "japanese": "遠回しの、暗黙の"
+        }
+      ]
+    },
+    {
+      "number": 1661,
+      "type": "赤",
+      "english": "bankrupt",
+      "japanese": "破産した",
+      "example": {
+        "en": "His company went {bankrupt}.",
+        "ja": "彼の会社は{破産した}"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "bankruptcy",
+          "part_of_speech": "名詞",
+          "japanese": "破産"
+        }
+      ]
+    },
+    {
+      "number": 1662,
+      "type": "赤",
+      "english": "eternal",
+      "japanese": "永遠の；不変の",
+      "example": {
+        "en": "the hope of {eternal} life",
+        "ja": "{永遠の}命の望み"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "eternity",
+          "part_of_speech": "名詞",
+          "japanese": "永遠"
+        },
+        {
+          "type": "=",
+          "english": "perpetual",
+          "part_of_speech": "形容詞",
+          "japanese": "不変の"
+        }
+      ]
+    },
+    {
+      "number": 1663,
+      "type": "赤",
+      "english": "sole",
+      "japanese": "唯一の",
+      "example": {
+        "en": "the {sole} survivor",
+        "ja": "{唯一の}生存者"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "solely",
+          "part_of_speech": "副詞",
+          "japanese": "単独で、1人で；単に"
+        },
+        {
+          "type": "=",
+          "english": "only",
+          "part_of_speech": "副詞",
+          "japanese": "単に"
+        }
+      ]
+    },
+    {
+      "number": 1664,
+      "type": "赤",
+      "english": "sour",
+      "japanese": "すっぱい",
+      "example": {
+        "en": "{sour} grapes",
+        "ja": "{すっぱい}ブドウ"
+      },
+      "related": []
+    },
+    {
+      "number": 1665,
+      "type": "赤",
+      "english": "notable",
+      "japanese": "注目すべき",
+      "example": {
+        "en": "a {notable} exception",
+        "ja": "{注目すべき}例外"
+      },
+      "related": []
+    },
+    {
+      "number": 1666,
+      "type": "赤",
+      "english": "affluent",
+      "japanese": "裕福な",
+      "example": {
+        "en": "an {affluent} society",
+        "ja": "{裕福な}社会"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "affluence",
+          "part_of_speech": "名詞",
+          "japanese": "豊かさ"
+        },
+        {
+          "type": "=",
+          "english": "rich",
+          "part_of_speech": "形容詞",
+          "japanese": "裕福な"
+        },
+        {
+          "type": "=",
+          "english": "wealthy",
+          "part_of_speech": "形容詞",
+          "japanese": "裕福な"
+        }
+      ]
+    },
+    {
+      "number": 1667,
+      "type": "赤",
+      "english": "naked",
+      "japanese": "裸の",
+      "example": {
+        "en": "a {naked} man",
+        "ja": "{裸の}男"
+      },
+      "related": []
+    },
+    {
+      "number": 1668,
+      "type": "赤",
+      "english": "vocal",
+      "japanese": "発声；声の",
+      "example": {
+        "en": "the {vocal} organ",
+        "ja": "{発声}器官"
+      },
+      "related": []
+    },
+    {
+      "number": 1669,
+      "type": "赤",
+      "english": "feminine",
+      "japanese": "女性の；女性的な",
+      "example": {
+        "en": "{feminine} beauty",
+        "ja": "{女性の}美しさ"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "feminist",
+          "part_of_speech": "名詞",
+          "japanese": "男女同権主義者"
+        },
+        {
+          "type": "⇔",
+          "english": "masculine",
+          "part_of_speech": "形容詞",
+          "japanese": "男性的な"
+        }
+      ]
+    },
+    {
+      "number": 1670,
+      "type": "赤",
+      "english": "vacant",
+      "japanese": "空いている；使用されていない",
+      "example": {
+        "en": "sit down in a {vacant} seat",
+        "ja": "{空いている}席に座る"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "vacancy",
+          "part_of_speech": "名詞",
+          "japanese": "空虚；空いたところ、空室"
+        },
+        {
+          "type": "⇔",
+          "english": "occupied",
+          "part_of_speech": "形容詞",
+          "japanese": "使用中の"
+        }
+      ]
+    },
+    {
+      "number": 1671,
+      "type": "赤",
+      "english": "exotic",
+      "japanese": "外来の；異国風の",
+      "example": {
+        "en": "native and {exotic} animals",
+        "ja": "在来と{外来の}動物"
+      },
+      "related": []
+    },
+    {
+      "number": 1672,
+      "type": "赤",
+      "english": "rigid",
+      "japanese": "厳格な；がんこな",
+      "example": {
+        "en": "{rigid} rules",
+        "ja": "{厳格な}規則"
+      },
+      "related": []
+    },
+    {
+      "number": 1673,
+      "type": "赤",
+      "english": "humid",
+      "japanese": "蒸し暑い；多湿の",
+      "example": {
+        "en": "{humid} summer weather",
+        "ja": "夏の{蒸し暑い}天気"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "humidity",
+          "part_of_speech": "名詞",
+          "japanese": "湿度"
+        },
+        {
+          "type": "=",
+          "english": "moisture",
+          "part_of_speech": "名詞",
+          "japanese": "湿度"
+        }
+      ]
+    },
+    {
+      "number": 1674,
+      "type": "赤",
+      "english": "outstanding",
+      "japanese": "傑出した；目立った",
+      "example": {
+        "en": "an {outstanding} scholar",
+        "ja": "{傑出した}学者"
+      },
+      "related": []
+    },
+    {
+      "number": 1675,
+      "type": "赤",
+      "english": "addicted",
+      "japanese": "中毒である；～に熱中した",
+      "example": {
+        "en": "be {addicted} to drugs",
+        "ja": "麻薬{中毒である}"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "addiction",
+          "part_of_speech": "名詞",
+          "japanese": "中毒"
+        },
+        {
+          "type": "◇",
+          "english": "addict",
+          "part_of_speech": "名詞",
+          "japanese": "中毒者、マニア"
+        },
+        {
+          "type": "◇",
+          "english": "addictive",
+          "part_of_speech": "形容詞",
+          "japanese": "中毒性の"
+        }
+      ]
+    },
+    {
+      "number": 1676,
+      "type": "赤",
+      "english": "vulnerable",
+      "japanese": "受けやすい；傷つきやすい",
+      "example": {
+        "en": "be {vulnerable} to attack",
+        "ja": "攻撃を{受けやすい}"
+      },
+      "related": []
+    },
+    {
+      "number": 1677,
+      "type": "赤",
+      "english": "spontaneous",
+      "japanese": "自然に起こる；自発的な",
+      "example": {
+        "en": "{spontaneous} laughter",
+        "ja": "{自然に起こる}笑い"
+      },
+      "related": []
+    },
+    {
+      "number": 1678,
+      "type": "赤",
+      "english": "greedy",
+      "japanese": "どん欲だ",
+      "example": {
+        "en": "be {greedy} for money",
+        "ja": "金に{どん欲だ}"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "greed",
+          "part_of_speech": "名詞",
+          "japanese": "どん欲"
+        }
+      ]
+    },
+    {
+      "number": 1679,
+      "type": "赤",
+      "english": "trivial",
+      "japanese": "ささいな；とるに足らない",
+      "example": {
+        "en": "a {trivial} matter",
+        "ja": "{ささいな}事柄"
+      },
+      "related": [
+        {
+          "type": "=",
+          "english": "trifling",
+          "part_of_speech": "形容詞",
+          "japanese": "とるに足らない"
+        }
+      ]
+    },
+    {
+      "number": 1680,
+      "type": "赤",
+      "english": "per capita",
+      "japanese": "一人当たりの",
+      "example": {
+        "en": "Japan's {per capita} income",
+        "ja": "日本の{一人当たりの}国民所得"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "per",
+          "part_of_speech": "前置詞",
+          "japanese": "～につき、ごとに"
+        }
+      ]
+    },
+    {
+      "number": 1681,
+      "type": "赤",
+      "english": "inherent",
+      "japanese": "元から伴う；本来備わった、固有の",
+      "example": {
+        "en": "the risks {inherent} in the sport",
+        "ja": "そのスポーツに{元から伴う}危険"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "inherit",
+          "part_of_speech": "動詞",
+          "japanese": "～を受け継ぐ"
+        },
+        {
+          "type": "◇",
+          "english": "inherently",
+          "part_of_speech": "副詞",
+          "japanese": "本来、生まれつき"
+        }
+      ]
+    },
+    {
+      "number": 1682,
+      "type": "赤",
+      "english": "promising",
+      "japanese": "前途有望な",
+      "example": {
+        "en": "a {promising} new actress",
+        "ja": "{前途有望な}新人女優"
+      },
+      "related": []
+    },
+    {
+      "number": 1683,
+      "type": "赤",
+      "english": "physiological",
+      "japanese": "生理的な",
+      "example": {
+        "en": "{physiological} reactions",
+        "ja": "{生理的な}反応"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "physiology",
+          "part_of_speech": "名詞",
+          "japanese": "生理学"
+        }
+      ]
+    },
+    {
+      "number": 1684,
+      "type": "赤",
+      "english": "clinical",
+      "japanese": "臨床",
+      "example": {
+        "en": "{clinical} trials of new drugs",
+        "ja": "新薬の{臨床}試験"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "clinic",
+          "part_of_speech": "名詞",
+          "japanese": "医院、診療所"
+        }
+      ]
+    },
+    {
+      "number": 1685,
+      "type": "赤",
+      "english": "chronic",
+      "japanese": "慢性の",
+      "example": {
+        "en": "{chronic} disease",
+        "ja": "{慢性の}病気"
+      },
+      "related": [
+        {
+          "type": "⇔",
+          "english": "acute",
+          "part_of_speech": "形容詞",
+          "japanese": "急性の"
+        }
+      ]
+    },
+    {
+      "number": 1686,
+      "type": "赤",
+      "english": "geological",
+      "japanese": "地質学的な",
+      "example": {
+        "en": "divisions of {geological} time",
+        "ja": "{地質学的な}時代区分"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "geology",
+          "part_of_speech": "名詞",
+          "japanese": "地質学"
+        }
+      ]
+    },
+    {
+      "number": 1687,
+      "type": "赤",
+      "english": "countless",
+      "japanese": "無数の",
+      "example": {
+        "en": "{countless} species of insects",
+        "ja": "{無数の}種類の昆虫"
+      },
+      "related": []
+    },
+    {
+      "number": 1688,
+      "type": "赤",
+      "english": "innate",
+      "japanese": "先天的な",
+      "example": {
+        "en": "{innate} ability to learn",
+        "ja": "{先天的な}学習能力"
+      },
+      "related": [
+        {
+          "type": "=",
+          "english": "inborn",
+          "part_of_speech": "形容詞",
+          "japanese": "先天的な"
+        }
+      ]
+    },
+    {
+      "number": 1689,
+      "type": "赤",
+      "english": "alert",
+      "japanese": "用心する；頭がさえている",
+      "example": {
+        "en": "be {alert} to every sound",
+        "ja": "あらゆる音に{用心する}"
+      },
+      "related": []
+    },
+    {
+      "number": 1690,
+      "type": "赤",
+      "english": "autonomous",
+      "japanese": "自動運転；自立した、自律の",
+      "example": {
+        "en": "{autonomous} cars",
+        "ja": "{自動運転}車"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "autonomy",
+          "part_of_speech": "名詞",
+          "japanese": "自主性、自律"
+        }
+      ]
+    },
+    {
+      "number": 1691,
+      "type": "赤",
+      "english": "simultaneously",
+      "japanese": "同時に",
+      "example": {
+        "en": "occur {simultaneously}",
+        "ja": "{同時に}起こる"
+      },
+      "related": []
+    },
+    {
+      "number": 1692,
+      "type": "赤",
+      "english": "utterly",
+      "japanese": "まったく；完全に",
+      "example": {
+        "en": "{utterly} different from others",
+        "ja": "他人と{まったく}異なる"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "utter",
+          "part_of_speech": "形容詞",
+          "japanese": "まったくの、完全な"
+        },
+        {
+          "type": "=",
+          "english": "totally",
+          "part_of_speech": "副詞",
+          "japanese": "完全に"
+        }
+      ]
+    },
+    {
+      "number": 1693,
+      "type": "赤",
+      "english": "drastically",
+      "japanese": "劇的に；徹底的に",
+      "example": {
+        "en": "change {drastically}",
+        "ja": "{劇的に}変化する"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "drastic",
+          "part_of_speech": "形容詞",
+          "japanese": "劇的な、徹底的な"
+        }
+      ]
+    },
+    {
+      "number": 1694,
+      "type": "赤",
+      "english": "necessarily",
+      "japanese": "必ずしも",
+      "example": {
+        "en": "not {necessarily} true",
+        "ja": "{必ずしも}本当でない"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "necessary",
+          "part_of_speech": "形容詞",
+          "japanese": "必要な；必然の"
+        },
+        {
+          "type": "◇",
+          "english": "necessity",
+          "part_of_speech": "名詞",
+          "japanese": "必要(性)"
+        }
+      ]
+    },
+    {
+      "number": 1695,
+      "type": "赤",
+      "english": "thereby",
+      "japanese": "そうすることで",
+      "example": {
+        "en": "He always tells the truth, {thereby} avoiding trouble.",
+        "ja": "彼はいつも真実を述べ、{そうすることで}、面倒を避けている"
+      },
+      "related": [
+        {
+          "type": "=",
+          "english": "by that means",
+          "part_of_speech": "副詞",
+          "japanese": "そうすることで"
+        }
+      ]
+    },
+    {
+      "number": 1696,
+      "type": "赤",
+      "english": "frankly",
+      "japanese": "率直に",
+      "example": {
+        "en": "speak {frankly}",
+        "ja": "{率直に}話す"
+      },
+      "related": [
+        {
+          "type": "◇",
+          "english": "frank",
+          "part_of_speech": "形容詞",
+          "japanese": "率直な"
+        }
+      ]
+    },
+    {
+      "number": 1697,
+      "type": "赤",
+      "english": "namely",
+      "japanese": "すなわち",
+      "example": {
+        "en": "the two cities, {namely}, Paris and Tokyo",
+        "ja": "その2つの都市、{すなわち}パリと東京"
+      },
+      "related": [
+        {
+          "type": "=",
+          "english": "that is to say",
+          "part_of_speech": "副詞",
+          "japanese": "すなわち"
+        }
+      ]
+    },
+    {
+      "number": 1698,
+      "type": "赤",
+      "english": "hence",
+      "japanese": "だから",
+      "example": {
+        "en": "He tried hard, {hence} his success.",
+        "ja": "彼は努力した。{だから}成功した。"
+      },
+      "related": []
+    },
+    {
+      "number": 1699,
+      "type": "赤",
+      "english": "via",
+      "japanese": "経由で",
+      "example": {
+        "en": "pay bills {via} the Internet",
+        "ja": "インターネット{経由で}代金を払う"
+      },
+      "related": [
+        {
+          "type": "=",
+          "english": "by way of",
+          "part_of_speech": "前置詞",
+          "japanese": "経由で"
+        }
+      ]
+    },
+    {
+      "number": 1700,
+      "type": "赤",
+      "english": "owing",
+      "japanese": "のために",
+      "example": {
+        "en": "{owing} to lack of fuel",
+        "ja": "燃料不足{のために}"
+      },
+      "related": []
+    }
+  ]
+}
