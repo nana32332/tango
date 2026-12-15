@@ -180,6 +180,11 @@
   .feedback { margin-top: 14px; padding: 10px 12px; border-radius: 10px; font-weight: 600; }
   .feedback.ok { background: var(--ok-soft); color: var(--ok); }
   .feedback.ng { background: var(--ng-soft); color: var(--ng); }
+  /* 答えた後の色：正解なら例文のハイライトも緑に、不正解なら正しい答えは黒で示す */
+  .feedback.ng .ans { color: var(--text); }
+  .card.res-ok mark { background: var(--ok-soft); color: var(--ok); }
+  .card.res-ok .btn.primary { background: var(--ok); border-color: var(--ok); }
+  .card.res-ng .choice.correct { background: var(--surface); border-color: var(--text); color: var(--text); font-weight: 700; }
   .diff { margin-top: 10px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; overflow-x: auto; }
   .diff-row { display: flex; align-items: center; gap: 10px; padding: 2px 0; }
   .diff-label { flex: none; width: 3.5em; color: var(--muted); font-size: .78rem; }
@@ -187,7 +192,7 @@
   .diff-chars span { display: inline-block; min-width: 1ch; text-align: center; border-radius: 3px; }
   .diff-chars .bad { background: var(--ng-soft); color: var(--ng); font-weight: 700; text-decoration: line-through; }
   .diff-chars .miss { background: var(--ng-soft); color: var(--ng); font-weight: 700; }
-  .diff-chars .fix { background: var(--ok-soft); color: var(--ok); font-weight: 700; }
+  .diff-chars .fix { background: var(--surface-2); color: var(--text); font-weight: 700; }
   .diff-chars .gap { color: var(--border); }
   .diff-note { margin-top: 6px; color: var(--muted); font-size: .8rem; }
 
@@ -595,8 +600,9 @@
     if (ok) session.correct++; else session.misses.push(w);
     markResult(w, ok);
     saveSession();
+    app.querySelector('.card').classList.add(ok ? 'res-ok' : 'res-ng');
     $('#quizFeedback').innerHTML = `
-      <div class="feedback ${ok ? 'ok' : 'ng'}">${ok ? '正解！' : '不正解'}　${esc(w.english)} ＝ ${esc(w.japanese)}</div>
+      <div class="feedback ${ok ? 'ok' : 'ng'}">${ok ? '正解！' : '不正解'}　<span class="ans">${esc(w.english)} ＝ ${esc(w.japanese)}</span></div>
       ${exampleBothHTML(w)}
       ${relatedHTML(w)}
       <div class="actions"><button class="btn primary" id="nextBtn">次へ <kbd>Enter</kbd></button></div>`;
@@ -675,8 +681,9 @@
     if ($('#typeMirror')) $('#typeMirror').textContent = input.value;
     $('#hintBtn').disabled = true;
     $('#skipBtn').disabled = true;
+    app.querySelector('.card').classList.add(ok ? 'res-ok' : 'res-ng');
     $('#typeFeedback').innerHTML = `
-      <div class="feedback ${ok ? 'ok' : 'ng'}">${ok ? '正解！' : '正解は'}　${esc(w.english)}</div>
+      <div class="feedback ${ok ? 'ok' : 'ng'}">${ok ? '正解！' : '正解は'}　<span class="ans">${esc(w.english)}</span></div>
       ${!ok && value ? diffHTML(value, w.english) : ''}
       ${w.rel ? '' : exampleBothHTML(w)}
       ${w.rel ? '' : relatedHTML(w)}
